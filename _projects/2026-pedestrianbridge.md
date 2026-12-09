@@ -3,7 +3,7 @@ layout: project
 title: Pedestrian Bridge Design Proposal 
 description: ENGRD 2020 Class project with Bridge Design 
 technologies:
-image: assets/images/Screenshot 2026-12-08 at 9.56.15 PM.png
+image: ../../assets/images/bridge.png
 featured: True   # change to true to always show this project on your home page
 ---
 
