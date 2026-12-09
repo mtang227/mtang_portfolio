@@ -25,7 +25,7 @@ kN total vertical load.
 
 In addition, the design must be ridgid, constructed from straight memebrs connected by idealized pin joints, and symmetricl about the centerline of the bridge.
 
-![Truss analysis](/assets/images/Truss-Analysis.png)
+![Truss analysis](../../assets/images/Truss-Analysis.png)
 
 My design meet all of the design and loading conditions specified. My Design recommendations: 
 - 4 panel warren truss 
